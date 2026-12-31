@@ -1,5 +1,7 @@
 global:
+  learn_more: "Lerni pli"
   language: "EO"
+  language_menu: "Lingvo"
 
 article:
   anchor_label: "Ankro"
@@ -31,6 +33,10 @@ article:
     enable: "Ŝalti zen-reĝimon"
     disable: "Malŝalti zen-reĝimon"
   opens_new_tab: "malfermiĝas en nova langeto"
+  views_title: "Vidoj"
+  likes_title: "Ŝatoj"
+  like: "Ŝati"
+  remove_like: "Forigi ŝaton"
 
 a11y:
   title: "Alirebleco-agordoj"
@@ -61,6 +67,7 @@ list:
   no_articles: "Ankoraŭ ne estas artikoloj ĉi tie listendaj."
 
 nav:
+  breadcrumb: "Navigada vojo"
   scroll_to_top_title: "Rulumi al supro"
   skip_to_main: "Salti al ĉefa enhavo"
 
@@ -96,3 +103,16 @@ cookie_notice:
 
 kofi:
   support_me: "Subtenu min"
+
+carousel:
+  previous: "Antaŭa bildo"
+  next: "Sekva bildo"
+  pause: "Paŭzigi"
+  play: "Ludi"
+  label: "Bilda karuselo"
+
+layout_switcher:
+  eyebrow: "Provejo de la etoso"
+  title: "Provu aranĝon de la hejmpaĝo"
+  intro: "La sama enhavo en ĉiu enkonstruita aranĝo de Blowfish. Elektu unu por antaŭvidi ĝin ĉi tie."
+  docs: "Dokumentado pri aranĝoj"

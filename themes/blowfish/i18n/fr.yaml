@@ -1,5 +1,7 @@
 global:
+  learn_more: "En savoir plus"
   language: "FR"
+  language_menu: "Langue"
 
 article:
   anchor_label: "Ancre"
@@ -25,6 +27,10 @@ article:
     enable: "Activer le mode zen"
     disable: "Désactiver le mode zen"
   opens_new_tab: "s'ouvre dans un nouvel onglet"
+  views_title: "Vues"
+  likes_title: "J'aime"
+  like: "J'aime"
+  remove_like: "Je n'aime plus"
 
 a11y:
   title: "Paramètres d'accessibilité"
@@ -55,7 +61,8 @@ list:
   no_articles: "Il n'y a pas encore d'article ici."
 
 nav:
-  scroll_to_top_title: "Faire défiler jusqu'au bas de la page"
+  breadcrumb: "Fil d'Ariane"
+  scroll_to_top_title: "Faire défiler jusqu'en haut de la page"
   skip_to_main: "Aller au contenu"
 
 search:
@@ -89,3 +96,16 @@ cookie_notice:
 
 kofi:
   support_me: "Soutenez-moi"
+
+carousel:
+  previous: "Diapositive précédente"
+  next: "Diapositive suivante"
+  pause: "Pause"
+  play: "Lecture"
+  label: "Carrousel d'images"
+
+layout_switcher:
+  eyebrow: "Terrain d'essai du thème"
+  title: "Essayez une mise en page d'accueil"
+  intro: "Le même contenu dans toutes les mises en page intégrées de Blowfish. Choisissez-en une pour la voir ici même."
+  docs: "Documentation des mises en page"

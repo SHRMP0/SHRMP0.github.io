@@ -1,5 +1,7 @@
 global:
+  learn_more: "Mehr erfahren"
   language: "DE"
+  language_menu: "Sprache"
 
 article:
   anchor_label: "Anker"
@@ -31,6 +33,10 @@ article:
     enable: "Zen-Modus aktivieren"
     disable: "Zen-Modus deaktivieren"
   opens_new_tab: "öffnet in einem neuen Tab"
+  views_title: "Aufrufe"
+  likes_title: "Likes"
+  like: "Gefällt mir"
+  remove_like: "Gefällt mir nicht mehr"
 
 a11y:
   title: "Einstellungen zur Barrierefreiheit"
@@ -61,6 +67,7 @@ list:
   no_articles: "Es gibt hier noch keine Beiträge."
 
 nav:
+  breadcrumb: "Brotkrümelnavigation"
   scroll_to_top_title: "Zum Anfang scrollen"
   skip_to_main: "Zum Hauptinhalt springen"
 
@@ -116,3 +123,16 @@ cookie_notice:
 
 kofi:
   support_me: "Unterstütze mich"
+
+carousel:
+  previous: "Vorheriges Bild"
+  next: "Nächstes Bild"
+  pause: "Pause"
+  play: "Abspielen"
+  label: "Bilderkarussell"
+
+layout_switcher:
+  eyebrow: "Theme ausprobieren"
+  title: "Probiere ein Startseiten-Layout aus"
+  intro: "Derselbe Inhalt in jedem eingebauten Blowfish-Layout. Wähle eines aus, um es direkt hier zu sehen."
+  docs: "Dokumentation der Layouts"

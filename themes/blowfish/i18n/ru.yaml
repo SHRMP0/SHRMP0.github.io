@@ -1,5 +1,7 @@
 global:
+  learn_more: "Подробнее"
   language: "RU"
+  language_menu: "Язык"
 
 article:
   anchor_label: "Якорь"
@@ -28,6 +30,10 @@ article:
   reply_by_email: "Ответить по электронной почте"
   reply_to: "Ответ на {{ .Title }}"
   opens_new_tab: "откроется в новой вкладке"
+  views_title: "Просмотры"
+  likes_title: "Отметки «Нравится»"
+  like: "Нравится"
+  remove_like: "Убрать отметку «Нравится»"
 
 a11y:
   title: "Настройки доступности"
@@ -58,6 +64,7 @@ list:
   no_articles: "Здесь пока нет статей."
 
 nav:
+  breadcrumb: "Навигационная цепочка"
   scroll_to_top_title: "Пролистать наверх"
   skip_to_main: "Перейти к основному содержимому"
 
@@ -92,3 +99,16 @@ cookie_notice:
 
 kofi:
   support_me: "Поддержите меня"
+
+carousel:
+  previous: "Предыдущий слайд"
+  next: "Следующий слайд"
+  pause: "Пауза"
+  play: "Воспроизвести"
+  label: "Карусель изображений"
+
+layout_switcher:
+  eyebrow: "Песочница темы"
+  title: "Попробуйте макет главной страницы"
+  intro: "То же содержимое во всех встроенных макетах Blowfish. Выберите любой, чтобы увидеть его прямо здесь."
+  docs: "Документация по макетам"

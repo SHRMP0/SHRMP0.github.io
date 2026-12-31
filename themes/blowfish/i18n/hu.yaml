@@ -1,5 +1,7 @@
 global:
+  learn_more: "Tudj meg többet"
   language: "HU"
+  language_menu: "Nyelv"
 
 article:
   anchor_label: "Horgony"
@@ -22,6 +24,10 @@ article:
   reply_by_email: "Válasz emailben"
   reply_to: "Válasz erre: {{ .Title }}"
   opens_new_tab: "új lapon nyílik meg"
+  views_title: "Megtekintések"
+  likes_title: "Kedvelések"
+  like: "Tetszik"
+  remove_like: "Kedvelés visszavonása"
 
 a11y:
   title: "Akadálymentességi beállítások"
@@ -52,6 +58,7 @@ list:
   no_articles: "Itt még nincsenek tartalmak."
 
 nav:
+  breadcrumb: "Morzsamenü"
   scroll_to_top_title: "Görgess fel"
   skip_to_main: "Ugrás a tartalomra"
 
@@ -86,3 +93,16 @@ cookie_notice:
 
 kofi:
   support_me: "Támogass engem"
+
+carousel:
+  previous: "Előző dia"
+  next: "Következő dia"
+  pause: "Szünet"
+  play: "Lejátszás"
+  label: "Képkarusszel"
+
+layout_switcher:
+  eyebrow: "Témajátszótér"
+  title: "Próbálj ki egy kezdőlap-elrendezést"
+  intro: "Ugyanaz a tartalom a Blowfish minden beépített elrendezésében. Válassz egyet, és itt helyben megnézheted."
+  docs: "Az elrendezések dokumentációja"

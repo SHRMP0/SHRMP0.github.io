@@ -1,5 +1,7 @@
 global:
+  learn_more: "Daha fazla bilgi"
   language: "TR"
+  language_menu: "Dil"
 
 article:
   # anchor_label: "Anchor"
@@ -21,6 +23,10 @@ article:
   reply_by_email: "E-posta ile yanıtla"
   reply_to: "Yanıt: {{ .Title }}"
   opens_new_tab: "yeni sekmede açılır"
+  views_title: "Görüntülenme"
+  likes_title: "Beğeniler"
+  like: "Beğen"
+  remove_like: "Beğeniyi kaldır"
 
 a11y:
   title: "Erişilebilirlik ayarları"
@@ -47,6 +53,7 @@ list:
   no_articles: "Henüz burada listelenecek bir makale yok."
 
 nav:
+  breadcrumb: "Gezinti yolu"
   scroll_to_top_title: "Yukarı çık"
   skip_to_main: "Ana içeriğe geç"
 
@@ -82,3 +89,16 @@ cookie_notice:
 
 kofi:
   support_me: "Beni destekle"
+
+carousel:
+  previous: "Önceki slayt"
+  next: "Sonraki slayt"
+  pause: "Duraklat"
+  play: "Oynat"
+  label: "Görsel slayt gösterisi"
+
+layout_switcher:
+  eyebrow: "Tema deneme alanı"
+  title: "Bir ana sayfa düzeni deneyin"
+  intro: "Aynı içerik, Blowfish'in tüm yerleşik düzenlerinde. Burada önizlemek için birini seçin."
+  docs: "Düzen belgeleri"

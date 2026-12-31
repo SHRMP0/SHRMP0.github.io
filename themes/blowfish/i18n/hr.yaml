@@ -1,5 +1,7 @@
 global:
+  learn_more: "Saznaj više"
   language: "HR"
+  language_menu: "Jezik"
 
 article:
   anchor_label: "Sidro"
@@ -28,6 +30,10 @@ article:
   reply_by_email: "Odgovori e-poštom"
   reply_to: "Odgovor na {{ .Title }}"
   opens_new_tab: "otvara se u novoj kartici"
+  views_title: "Pregledi"
+  likes_title: "Sviđanja"
+  like: "Sviđa mi se"
+  remove_like: "Ukloni sviđanje"
 
 a11y:
   title: "Postavke pristupačnosti"
@@ -54,6 +60,7 @@ list:
   no_articles: "Ovdje još nema članaka"
 
 nav:
+  breadcrumb: "Navigacijski put"
   scroll_to_top_title: "Otiđi na vrh"
   skip_to_main: "Otiđi na glavni sadržaj"
 
@@ -88,3 +95,16 @@ cookie_notice:
 
 kofi:
   support_me: "Podržite me"
+
+carousel:
+  previous: "Prethodni slajd"
+  next: "Sljedeći slajd"
+  pause: "Pauziraj"
+  play: "Pokreni"
+  label: "Vrtuljak slika"
+
+layout_switcher:
+  eyebrow: "Isprobavanje teme"
+  title: "Isprobaj raspored početne stranice"
+  intro: "Isti sadržaj u svim ugrađenim Blowfish rasporedima. Odaberi jedan za pregled na ovom mjestu."
+  docs: "Dokumentacija rasporeda"

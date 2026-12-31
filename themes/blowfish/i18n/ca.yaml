@@ -1,5 +1,7 @@
 global:
+  learn_more: "Més informació"
   language: "CA"
+  language_menu: "Idioma"
 
 article:
   anchor_label: "Àncora"
@@ -31,6 +33,10 @@ article:
     enable: "Habilita el mode zen"
     disable: "Inhabilita el mode zen"
   opens_new_tab: "s'obre en una pestanya nova"
+  views_title: "Visualitzacions"
+  likes_title: "M'agrades"
+  like: "M'agrada"
+  remove_like: "Treu el m'agrada"
 
 a11y:
   title: "Paràmetres d'accessibilitat"
@@ -61,6 +67,7 @@ list:
   no_articles: "Encara no hi ha cap article per mostrar."
 
 nav:
+  breadcrumb: "Ruta de navegació"
   scroll_to_top_title: "Torna a l'inici"
   skip_to_main: "Ves al contingut"
 
@@ -99,3 +106,16 @@ cookie_notice:
 
 kofi:
   support_me: "Dóna'm suport"
+
+carousel:
+  previous: "Diapositiva anterior"
+  next: "Diapositiva següent"
+  pause: "Pausa"
+  play: "Reprodueix"
+  label: "Carrusel d'imatges"
+
+layout_switcher:
+  eyebrow: "Zona de proves del tema"
+  title: "Prova un disseny de pàgina d'inici"
+  intro: "El mateix contingut en tots els dissenys integrats de Blowfish. Tria'n un per veure'l aquí mateix."
+  docs: "Documentació dels dissenys"

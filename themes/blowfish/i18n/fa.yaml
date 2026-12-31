@@ -1,5 +1,7 @@
 global:
+  learn_more: "بیشتر بدانید"
   language: "FA"
+  language_menu: "زبان"
 
 article:
   anchor_label: "لنگر"
@@ -31,6 +33,10 @@ article:
     enable: "فعال کردن حالت تمام متن"
     disable: "غیر فعال کردن حالت تمام متن"
   opens_new_tab: "در زبانهٔ جدید باز می‌شود"
+  views_title: "بازدیدها"
+  likes_title: "پسندها"
+  like: "پسندیدن"
+  remove_like: "حذف پسند"
 
 a11y:
   title: "تنظیمات دسترسی"
@@ -61,6 +67,7 @@ list:
   no_articles: "هیچ مقاله‌ای برای نمایش وجود ندارد."
 
 nav:
+  breadcrumb: "مسیر راهنما"
   scroll_to_top_title: "بازگشت به بالا"
   skip_to_main: "رفتن به محتوای اصلی"
 
@@ -98,3 +105,16 @@ cookie_notice:
 
 kofi:
   support_me: "از من حمایت کنید"
+
+carousel:
+  previous: "اسلاید قبلی"
+  next: "اسلاید بعدی"
+  pause: "توقف"
+  play: "پخش"
+  label: "نمایش اسلایدی تصاویر"
+
+layout_switcher:
+  eyebrow: "محیط آزمایش قالب"
+  title: "یک چیدمان صفحهٔ اصلی را امتحان کنید"
+  intro: "همان محتوا در همهٔ چیدمان‌های داخلی Blowfish. یکی را انتخاب کنید تا همین‌جا پیش‌نمایش آن را ببینید."
+  docs: "مستندات چیدمان‌ها"

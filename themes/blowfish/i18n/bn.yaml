@@ -1,5 +1,7 @@
 global:
+  learn_more: "আরও জানুন"
   language: "BN"
+  language_menu: "ভাষা"
 
 article:
   anchor_label: "Anchor"
@@ -28,6 +30,10 @@ article:
   reply_by_email: "ইমেইলে উত্তর দিন"
   reply_to: "উত্তর: {{ .Title }}"
   opens_new_tab: "নতুন ট্যাবে খোলে"
+  views_title: "ভিউ"
+  likes_title: "পছন্দ"
+  like: "পছন্দ করুন"
+  remove_like: "পছন্দ সরান"
 
 a11y:
   title: "অ্যাক্সেসিবিলিটি সেটিংস"
@@ -47,13 +53,14 @@ error:
 footer:
   dark_appearance: "ডার্ক মোডে স্যুইচ করুন"
   light_appearance: "লাইট মোডে স্যুইচ করুন"
-  powered_by: "{{ .Hugo }} এবং {{ .Blowfish }} দ্বারা চালিত"
+  powered_by: "{{ .Hugo }} এবং {{ .Theme }} দ্বারা চালিত"
 
 list:
   externalurl_title: "অন্য ওয়েবসাইটের লিংক"
   no_articles: "এখানে তালিকাভুক্ত করার মতো আপাতত কিছুই নেই।"
 
 nav:
+  breadcrumb: "ব্রেডক্রাম্ব"
   scroll_to_top_title: "পেজের উপরের দিকে যান"
   skip_to_main: "মূল বিষয়ে যান"
 
@@ -88,3 +95,16 @@ cookie_notice:
 
 kofi:
   support_me: "আমাকে সমর্থন করুন"
+
+carousel:
+  previous: "আগের স্লাইড"
+  next: "পরের স্লাইড"
+  pause: "বিরতি"
+  play: "চালান"
+  label: "ছবির স্লাইডশো"
+
+layout_switcher:
+  eyebrow: "থিম প্লেগ্রাউন্ড"
+  title: "হোমপেজের একটি লেআউট ব্যবহার করে দেখুন"
+  intro: "একই কনটেন্ট, Blowfish-এর প্রতিটি বিল্ট-ইন লেআউটে। এখানেই প্রিভিউ দেখতে একটি বেছে নিন।"
+  docs: "লেআউট ডকুমেন্টেশন"

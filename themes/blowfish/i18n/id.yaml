@@ -1,5 +1,7 @@
 global:
+  learn_more: "Pelajari lebih lanjut"
   language: "ID"
+  language_menu: "Bahasa"
 
 article:
   anchor_label: "Anchor"
@@ -28,6 +30,10 @@ article:
   reply_by_email: "Balas melalui email"
   reply_to: "Balasan untuk {{ .Title }}"
   opens_new_tab: "terbuka di tab baru"
+  views_title: "Dilihat"
+  likes_title: "Suka"
+  like: "Suka"
+  remove_like: "Batalkan suka"
 
 a11y:
   title: "Pengaturan aksesibilitas"
@@ -58,6 +64,7 @@ list:
   no_articles: "Belum ada artikel untuk dicantumkan di sini."
 
 nav:
+  breadcrumb: "Jejak navigasi"
   scroll_to_top_title: "Gulir ke atas"
   skip_to_main: "Lewati ke konten utama"
 
@@ -92,3 +99,16 @@ cookie_notice:
 
 kofi:
   support_me: "Dukung saya"
+
+carousel:
+  previous: "Slide sebelumnya"
+  next: "Slide berikutnya"
+  pause: "Jeda"
+  play: "Putar"
+  label: "Korsel gambar"
+
+layout_switcher:
+  eyebrow: "Area uji coba tema"
+  title: "Coba tata letak beranda"
+  intro: "Konten yang sama dalam setiap tata letak bawaan Blowfish. Pilih salah satu untuk melihat pratinjaunya di sini."
+  docs: "Dokumentasi tata letak"

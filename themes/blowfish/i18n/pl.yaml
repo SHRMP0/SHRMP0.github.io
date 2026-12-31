@@ -1,5 +1,7 @@
 global:
+  learn_more: "Dowiedz się więcej"
   language: "PL"
+  language_menu: "Język"
 
 article:
   anchor_label: "Kotwica"
@@ -28,6 +30,10 @@ article:
   reply_by_email: "Odpowiedz przez email"
   reply_to: "Odpowiedź na {{ .Title }}"
   opens_new_tab: "otwiera się w nowej karcie"
+  views_title: "Wyświetlenia"
+  likes_title: "Polubienia"
+  like: "Lubię to"
+  remove_like: "Cofnij polubienie"
 
 a11y:
   title: "Ustawienia dostępności"
@@ -59,6 +65,7 @@ list:
   no_articles: "Nie ma jeszcze artykułów do wyświetlenia"
 
 nav:
+  breadcrumb: "Ścieżka nawigacji"
   scroll_to_top_title: "Przewiń do góry"
   skip_to_main: "Przewiń do głównej treści"
 
@@ -93,3 +100,16 @@ cookie_notice:
 
 kofi:
   support_me: "Wesprzyj mnie"
+
+carousel:
+  previous: "Poprzedni slajd"
+  next: "Następny slajd"
+  pause: "Wstrzymaj"
+  play: "Odtwórz"
+  label: "Karuzela obrazów"
+
+layout_switcher:
+  eyebrow: "Wypróbuj motyw"
+  title: "Wypróbuj układ strony głównej"
+  intro: "Ta sama treść w każdym wbudowanym układzie Blowfish. Wybierz jeden, aby zobaczyć go tutaj."
+  docs: "Dokumentacja układów"

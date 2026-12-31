@@ -1,5 +1,7 @@
 global:
+  learn_more: "Más información"
   language: "ES"
+  language_menu: "Idioma"
 
 article:
   anchor_label: "Ancla"
@@ -31,6 +33,10 @@ article:
     enable: "Activar modo zen"
     disable: "Desactivar modo zen"
   opens_new_tab: "se abre en una pestaña nueva"
+  views_title: "Visualizaciones"
+  likes_title: "Me gusta"
+  like: "Me gusta"
+  remove_like: "Quitar me gusta"
 
 a11y:
   title: "Configuración de accesibilidad"
@@ -57,6 +63,7 @@ list:
   no_articles: "Aún no hay artículos para listar aquí."
 
 nav:
+  breadcrumb: "Ruta de navegación"
   scroll_to_top_title: "Ir arriba"
   skip_to_main: "Ir al contenido"
 
@@ -91,3 +98,16 @@ cookie_notice:
 
 kofi:
   support_me: "Apóyame"
+
+carousel:
+  previous: "Diapositiva anterior"
+  next: "Diapositiva siguiente"
+  pause: "Pausar"
+  play: "Reproducir"
+  label: "Carrusel de imágenes"
+
+layout_switcher:
+  eyebrow: "Zona de pruebas del tema"
+  title: "Prueba un diseño de página de inicio"
+  intro: "El mismo contenido en todos los diseños integrados de Blowfish. Elige uno para verlo aquí mismo."
+  docs: "Documentación de los diseños"

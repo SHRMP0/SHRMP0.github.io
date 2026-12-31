@@ -1,5 +1,7 @@
 global:
+  learn_more: "Saiba mais"
   language: "PT-BR"
+  language_menu: "Idioma"
 
 article:
   anchor_label: "Âncora"
@@ -25,6 +27,10 @@ article:
   reply_by_email: "Responder por email"
   reply_to: "Resposta a {{ .Title }}"
   opens_new_tab: "abre em uma nova aba"
+  views_title: "Visualizações"
+  likes_title: "Curtidas"
+  like: "Curtir"
+  remove_like: "Remover curtida"
 
 a11y:
   title: "Configurações de acessibilidade"
@@ -55,6 +61,7 @@ list:
   no_articles: "Não tem artigos para listar aqui ainda."
 
 nav:
+  breadcrumb: "Trilha de navegação"
   scroll_to_top_title: "Ir para o topo"
   skip_to_main: "Ir para o conteúdo principal"
 
@@ -89,3 +96,16 @@ cookie_notice:
 
 kofi:
   support_me: "Me apoie"
+
+carousel:
+  previous: "Slide anterior"
+  next: "Próximo slide"
+  pause: "Pausar"
+  play: "Reproduzir"
+  label: "Carrossel de imagens"
+
+layout_switcher:
+  eyebrow: "Área de testes do tema"
+  title: "Experimente um layout de página inicial"
+  intro: "O mesmo conteúdo em todos os layouts integrados do Blowfish. Escolha um para vê-lo aqui mesmo."
+  docs: "Documentação dos layouts"

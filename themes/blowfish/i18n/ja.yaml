@@ -1,5 +1,7 @@
 global:
+  learn_more: "詳しく見る"
   language: "JA"
+  language_menu: "言語"
 
 article:
   anchor_label: "アンカー"
@@ -31,6 +33,10 @@ article:
     enable: "Zenモードを有効にする"
     disable: "Zenモードを無効にする"
   opens_new_tab: "新しいタブで開きます"
+  views_title: "閲覧数"
+  likes_title: "いいね数"
+  like: "いいね"
+  remove_like: "いいねを取り消す"
 
 a11y:
   title: "アクセシビリティ設定"
@@ -61,6 +67,7 @@ list:
   no_articles: "ここに掲載する記事はまだありません。"
 
 nav:
+  breadcrumb: "パンくずリスト"
   scroll_to_top_title: "TOPへスクロール"
   skip_to_main: "メインコンテンツへスキップ"
 
@@ -115,3 +122,16 @@ cookie_notice:
 
 kofi:
   support_me: "支援する"
+
+carousel:
+  previous: "前のスライド"
+  next: "次のスライド"
+  pause: "一時停止"
+  play: "再生"
+  label: "画像カルーセル"
+
+layout_switcher:
+  eyebrow: "テーマのお試し"
+  title: "トップページのレイアウトを試す"
+  intro: "同じコンテンツを Blowfish のすべての組み込みレイアウトで表示できます。選ぶとこの場でプレビューされます。"
+  docs: "レイアウトのドキュメント"

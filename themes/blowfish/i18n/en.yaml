@@ -1,5 +1,7 @@
 global:
+  learn_more: "Learn more"
   language: "EN"
+  language_menu: "Language"
 
 article:
   anchor_label: "Anchor"
@@ -31,6 +33,10 @@ article:
     enable: "Enable zen mode"
     disable: "Disable zen mode"
   opens_new_tab: "opens in a new tab"
+  views_title: "Views"
+  likes_title: "Likes"
+  like: "Like"
+  remove_like: "Remove like"
 
 a11y:
   title: "Accessibility settings"
@@ -62,6 +68,7 @@ list:
   no_articles: "There are no articles to list here yet."
 
 nav:
+  breadcrumb: "Breadcrumb"
   close_menu: "Close menu"
   footer_menu: "Footer menu"
   main_menu: "Main menu"
@@ -115,3 +122,16 @@ admonition:
 
 kofi:
   support_me: "Support me"
+
+carousel:
+  previous: "Previous slide"
+  next: "Next slide"
+  pause: "Pause"
+  play: "Play"
+  label: "Image carousel"
+
+layout_switcher:
+  eyebrow: "Theme playground"
+  title: "Try a homepage layout"
+  intro: "Same content, every built-in Blowfish layout. Pick one to preview it in place."
+  docs: "Layout documentation"

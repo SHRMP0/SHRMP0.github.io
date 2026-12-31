@@ -1,5 +1,7 @@
 global:
+  learn_more: "Läs mer"
   language: "SV"
+  language_menu: "Språk"
 
 article:
   anchor_label: "Ankare"
@@ -22,6 +24,10 @@ article:
   reply_by_email: "Svara via email"
   reply_to: "Svar på {{ .Title }}"
   opens_new_tab: "öppnas i en ny flik"
+  views_title: "Visningar"
+  likes_title: "Gillamarkeringar"
+  like: "Gilla"
+  remove_like: "Sluta gilla"
 
 a11y:
   title: "Tillgänglighetsinställningar"
@@ -52,6 +58,7 @@ list:
   no_articles: "Det finns ännu inga artiklar listade här."
 
 nav:
+  breadcrumb: "Brödsmulor"
   scroll_to_top_title: "Tillbaka upp"
   skip_to_main: "Hoppa till huvudinnehållet"
 
@@ -86,3 +93,16 @@ cookie_notice:
 
 kofi:
   support_me: "Stöd mig"
+
+carousel:
+  previous: "Föregående bild"
+  next: "Nästa bild"
+  pause: "Pausa"
+  play: "Spela upp"
+  label: "Bildkarusell"
+
+layout_switcher:
+  eyebrow: "Testa temat"
+  title: "Prova en layout för startsidan"
+  intro: "Samma innehåll i alla inbyggda Blowfish-layouter. Välj en för att se den här."
+  docs: "Dokumentation om layouter"

@@ -51,9 +51,11 @@
       <div class="cursor-pointer flex items-center">
         {{ $newTab := or (strings.HasPrefix .URL "http:") (strings.HasPrefix .URL "https:") }}
         {{ $note := partial "new-tab-note.html" $newTab }}
+        {{ $current := partial "menu-current.html" . }}
         <a
           {{ if .URL }}
             href="{{ .URL }}"
+            {{ with $current }}aria-current="{{ . }}"{{ end }}
             {{ if $newTab }}target="_blank"{{ end }}
           {{ else }}
             tabindex="0"
@@ -64,7 +66,7 @@
           class="flex items-center text-sm font-medium bf-icon-color-hover"
           title="{{ .Title }}">
           {{ if .Pre }}
-            <span {{ if and .Pre .Name }}class="mr-1"{{ end }}>
+            <span {{ if and .Pre .Name }}class="me-1"{{ end }}>
               {{ partial "icon.html" .Pre }}
             </span>
           {{ end }}
@@ -82,13 +84,15 @@
             {{ range .Children }}
               {{ $newTab := or (strings.HasPrefix .URL "http:") (strings.HasPrefix .URL "https:") }}
               {{ $note := partial "new-tab-note.html" $newTab }}
+              {{ $current := partial "menu-current.html" . }}
               <a
                 href="{{ .URL }}"
+                {{ with $current }}aria-current="{{ . }}"{{ end }}
                 {{ if $newTab }}target="_blank"{{ end }}
                 {{ with or .Name .Pre }}aria-label="{{ . }}{{ $note }}"{{ end }}
                 class="flex items-center bf-icon-color-hover">
                 {{ if .Pre }}
-                  <span {{ if and .Pre .Name }}class="mr-1"{{ end }}>
+                  <span {{ if and .Pre .Name }}class="me-1"{{ end }}>
                     {{ partial "icon.html" .Pre }}
                   </span>
                 {{ end }}
@@ -104,14 +108,16 @@
   {{ else }}
     {{ $newTab := or (strings.HasPrefix .URL "http:") (strings.HasPrefix .URL "https:") }}
     {{ $note := partial "new-tab-note.html" $newTab }}
+    {{ $current := partial "menu-current.html" . }}
     <a
       href="{{ .URL }}"
+      {{ with $current }}aria-current="{{ . }}"{{ end }}
       {{ if $newTab }}target="_blank"{{ end }}
       class="flex items-center bf-icon-color-hover"
       {{ with or .Name .Pre }}aria-label="{{ . }}{{ $note }}"{{ end }}
       title="{{ .Title }}">
       {{ if .Pre }}
-        <span {{ if and .Pre .Name }}class="mr-1"{{ end }}>
+        <span {{ if and .Pre .Name }}class="me-1"{{ end }}>
           {{ partial "icon.html" .Pre }}
         </span>
       {{ end }}
